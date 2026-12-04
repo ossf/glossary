@@ -1,19 +1,23 @@
 ---
-name: Initiate a New Localization Team
-about: Issue to inform the initiation of localization for a new language to cncf/glossary
+name: Propose Localization Support
+about: Propose a discussion about localization support for the OpenSSF Glossary
 labels:
 - enhancement
 ---
 
-# This issue is to initiate a new l10n Team
+# Propose localization support for the OpenSSF Glossary
 
-Please only use this template for submitting a new l10n team initiation requests. 
+The OpenSSF Glossary currently documents its English-language content, and a
+project-specific localization process has not been established. Please read the
+localization context before proposing a localization effort.
 
-See https://github.com/cncf/glossary/blob/main/LOCALIZATION.md for basic requirements for a new l10n team.
+Please read the [localization context](https://github.com/ossf/glossary/blob/main/LOCALIZATION.md).
+To discuss whether localization support is in scope, contact the project
+community in the [#wg-best-practices-ossdev OpenSSF Slack channel](https://openssf.slack.com/archives/C01AHCRP8BT).
 
 ---
 
-### (1) The language and language code for l10n
+### (1) Proposed language and language code
 Find localization's two-letter language code from [ISO 639-1 standard](https://www.loc.gov/standards/iso639-2/php/code_list.php).
 
 For example, the two-letter code for Korean is `ko`.
@@ -22,18 +26,17 @@ For example, the two-letter code for Korean is `ko`.
  - Language two-letter code (ex: `ko`): 
 
 
-### (2) List of volunteers
-Name and GitHub Username for each l10n volunteer. Add `[A]` to make them approvers.
+### (2) Interested contributors (optional)
+List names and GitHub usernames of people interested in helping, if known.
 
-Ex: `- [A] Seokho Son (@seokho-son)`
+Example: `- Contributor Name (@github-username)`
 
 - 
 - 
 - 
 
 ---
-### (Note) Next actions from maintainers
+### (Note) Next steps
 
- - Create a new development branch for the l10n. (ex: `dev-ko`)
- - Update codeowners to add l10n contents approvers.
- - Add a new label for the language.
+Maintainers will discuss whether localization support is appropriate and, if
+so, establish a project-specific process before localization work begins.
