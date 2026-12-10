@@ -29,6 +29,6 @@ jobs:
           set -o errexit
           diff content/es/.wordlist.txt <(LC_ALL= sort -f content/es/.wordlist.txt)
       - name: GitHub Spellcheck Action
-        uses: rojopolis/spellcheck-github-actions@78be9dbb78217f6319c989414ffa21aae05abf37 #v0.60.0
+        uses: rojopolis/spellcheck-github-actions@78be9dbb78217f6319c989414ffa21aae05abf37 #v1.0.1
         with:
           config_path: content/es/.spellcheck.yml
