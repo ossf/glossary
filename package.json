@@ -32,7 +32,7 @@
     "postcss-cli": "^11.0.0"
   },
   "optionalDependencies": {
-    "npm-check-updates": "^19.6.5"
+    "npm-check-updates": "^23.1.0"
   },
   "enginesComment": "Ensure that engines.node value stays consistent with the project's .nvmrc",
   "engines": {
